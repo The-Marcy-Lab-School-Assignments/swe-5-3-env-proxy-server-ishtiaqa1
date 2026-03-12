@@ -1,6 +1,6 @@
 # Securing API Keys
 
-Deployment Link: <<<<<< PUT YOUR DEPLOYMENT LINK HERE >>>>>>
+Deployment Link: <<<<<< [DEPLOYMENT LINK IS HERE](https://swe-5-3-env-proxy-server-ishtiaqa1.onrender.com/) >>>>>>
 
 In this assignment, you will be given a working frontend application that attempts to fetch gifs. You'll use Express as a middleman for API requests, allowing us to deploy the project while keeping the API key secure.
 
